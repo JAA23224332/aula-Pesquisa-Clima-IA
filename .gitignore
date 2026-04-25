@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Data files (não versionar dados sensíveis)
+*.csv
+*.xlsx
+
+# Ambiente
+.env
+.venv/
